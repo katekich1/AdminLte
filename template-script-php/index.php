@@ -1,3 +1,8 @@
+<?php 
+include ('./template/header.php')
+?>
+
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -49,3 +54,7 @@
 
 </body>
 </html>
+
+<?php 
+include ('./template/footer.php')
+?>
